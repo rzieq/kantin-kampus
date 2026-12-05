@@ -3,6 +3,8 @@ def nama_menu(kode):
         return "Nasi Goreng"
     elif kode == 2:
         return "Mie Ayam"
+    elif kode == 3:
+        return "Es Teh"
     else:
         return "Tidak Ada"
 
