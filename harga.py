@@ -14,7 +14,7 @@ def harga_menu(kode):
     elif kode == 2:
         return 12000
     elif kode == 3:
-        return 5000
+        return 7000
     else:
         return 0
 
